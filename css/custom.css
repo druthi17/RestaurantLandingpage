@@ -1,0 +1,217 @@
+body {
+  scroll-behavior: smooth;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+section {
+  padding: 80px 0;
+}
+
+.nav-link.active {
+  font-weight: bold;
+  color: #ffc107 !important;
+}
+
+.btn-primary {
+  background-color: #c0392b;
+  border: none;
+}
+
+.btn-outline-light {
+  border-color: #d27b1e;
+  color: #cb600ebc;
+}
+
+#hero .carousel-item img {
+  height: 10vh;
+  object-fit: cover;
+}
+
+#hero .position-absolute {
+  z-index: 10;
+}
+
+.gallery-item img {
+  transition: transform 0.3s ease;
+  cursor: pointer;
+}
+
+.gallery-item img:hover {
+  transform: scale(1.05);
+}
+/* ========== Base ========== */
+body {
+  font-family: 'Segoe UI', sans-serif;
+  scroll-behavior: smooth;
+  background-color: #ffffff;
+  color: #212529;
+}
+
+section {
+  padding: 80px 0;
+}
+
+h2 {
+  font-weight: 600;
+  margin-bottom: 2rem;
+}
+
+/* ========== Navbar ========== */
+.navbar {
+  transition: background-color 0.3s ease;
+}
+
+.nav-link.active {
+  font-weight: bold;
+  color: #ffc107 !important;
+}
+
+/* ========== Buttons ========== */
+.btn-primary {
+  background-color: #c0392b;
+  border: none;
+}
+
+.btn-outline-light {
+  border-color: #fff;
+  color: #fff;
+}
+
+.btn-outline-light:hover {
+  background-color: #fff;
+  color: #c0392b;
+}
+
+/* ========== Hero Section ========== */
+#hero .carousel-item img {
+  height: 100vh;
+  object-fit: cover;
+}
+
+#hero .position-absolute {
+  z-index: 10;
+}
+
+#hero h1 {
+  font-size: 3rem;
+  font-weight: 700;
+}
+
+#hero p {
+  font-size: 1.25rem;
+}
+
+/* ========== About Section ========== */
+#about img {
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+/* ========== Menu Section ========== */
+.card {
+  background-color: #f8f9fa;
+  border: none;
+  transition: transform 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+#specialBadge {
+  font-size: 0.8rem;
+}
+
+/* ========== Gallery Section ========== */
+.gallery-item img {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+}
+
+.gallery-item img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.3);
+}
+
+.modal-content img {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+
+/* ========== Testimonials Section ========== */
+#testimonials {
+  background: linear-gradient(to right, #ffe0c3, #ffb4a2);
+}
+
+#testimonials blockquote {
+  font-style: italic;
+  font-size: 1.2rem;
+}
+
+#testimonials footer {
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+/* ========== Contact Section ========== */
+#contact iframe {
+  border-radius: 8px;
+  margin-top: 1rem;
+}
+
+form input,
+form textarea {
+  border-radius: 6px;
+}
+
+/* ========== Footer ========== */
+footer {
+  background-color: #343a40;
+  color: white;
+  padding: 20px 0;
+}
+
+footer a {
+  color: #ffc107;
+  text-decoration: none;
+}
+
+footer a:hover {
+  text-decoration: underline;
+}
+.gallery-item img {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+}
+
+.gallery-item img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 15px rgba(237, 225, 225, 0.3);
+}
+
+.modal-content img {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+#testimonials {
+  background: linear-gradient(to right, #ffe0c3, #ffb4a2);
+}
+#hero .carousel-item img {
+  height: 100vh;
+  object-fit: cover;
+}
+
+.carousel-caption {
+  z-index: 2;
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.carousel-caption h1,
+.carousel-caption h2,
+.carousel-caption p {
+  text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.6);
+}
